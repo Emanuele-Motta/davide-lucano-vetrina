@@ -263,7 +263,7 @@ export const itTranslations: Translations = {
     studioName: "Studio Fisioterapia Dott. Davide Lucano",
     doctorName: "Dott. Davide Lucano",
     doctorRole: "Fisioterapista",
-    registration: "Iscrizione Albo FNOFI Milano n. 1420",
+    registration: `Iscrizione Albo FNOFI Milano n. ${siteConfig.doctor.alboNumber}`,
     address: siteConfig.studio.address,
     addressCity: `${siteConfig.studio.cap} ${siteConfig.studio.city} (${siteConfig.studio.province})`,
     phone: siteConfig.studio.phone,
@@ -292,7 +292,7 @@ export const itTranslations: Translations = {
     ctaServices: "Terapie & Servizi",
     badges: {
       alboTitle: "Albo FNOFI Milano",
-      alboDesc: "Iscrizione n. 1420",
+      alboDesc: `Iscrizione n. ${siteConfig.doctor.alboNumber}`,
       taxTitle: "Sedute individuali",
       taxDesc: "Su appuntamento",
       locationTitle: "Informazioni fiscali",
@@ -305,13 +305,13 @@ export const itTranslations: Translations = {
     subtitle: "Ascolto e valutazione funzionale per definire insieme un percorso adatto alle tue esigenze.",
     doctor: {
       name: "Dott. Davide Lucano",
-      title: "Fisioterapista • Albo FNOFI Milano n. 1420",
+      title: `Fisioterapista • Albo FNOFI Milano n. ${siteConfig.doctor.alboNumber}`,
       bio: "Fisioterapista laureato presso l'Università degli Studi di Milano con Master di I livello in Terapia Manuale e Fisioterapia Muscoloscheletrica. Esperienza clinica maturata presso importanti strutture sanitarie milanesi (Don Gnocchi, San Carlo, Pio Albergo Trivulzio).",
       credentials: [
         "Laurea in Fisioterapia (Università degli Studi di Milano)",
         "Master di I livello in Terapia Manuale e Fisioterapia Muscoloscheletrica",
         "Esperienza clinica c/o Fondazione Don Gnocchi, Ospedale San Carlo e Pio Albergo Trivulzio",
-        "Iscritto all'Ordine dei Fisioterapisti FNOFI Milano n. 1420"
+        `Iscritto all'Ordine dei Fisioterapisti FNOFI Milano n. ${siteConfig.doctor.alboNumber}`
       ],
       individualSessions: "Sedute 1-a-1 dedicate"
     },
@@ -337,7 +337,7 @@ export const itTranslations: Translations = {
   services: {
     badge: "Aree di Intervento",
     title: "Servizi & Terapie.",
-    subtitle: "Percorsi di fisioterapia e riabilitazione definiti in base alla valutazione e agli obiettivi concordati.",
+    subtitle: "Dalla prima valutazione ai trattamenti successivi, con durata e tariffe indicate chiaramente.",
     allCategory: "Tutti",
     bookNow: "Prenota ora",
     clinicalDetails: "Dettagli clinici",
@@ -348,7 +348,7 @@ export const itTranslations: Translations = {
         shortDesc: "Colloquio anamnestico, valutazione funzionale e definizione condivisa degli obiettivi.",
         fullDesc: "La visita, della durata prevista di 60 minuti, comprende un colloquio anamnestico e una valutazione funzionale. In base alle esigenze della persona, possono seguire un trattamento iniziale e la definizione condivisa degli obiettivi riabilitativi.",
         duration: "60 min",
-        price: "",
+        price: "80 €",
         category: "Diagnostica",
         icon: "Stethoscope",
         benefits: [
@@ -363,8 +363,8 @@ export const itTranslations: Translations = {
         title: "Terapia Manuale & Riabilitazione Muscoloscheletrica",
         shortDesc: "Mobilizzazioni articolari, trazioni, rilascio miofasciale e trattamento di colonna e articolazioni.",
         fullDesc: "Il trattamento può includere mobilizzazioni, tecniche manuali ed esercizi, selezionati in base alla valutazione e agli obiettivi concordati.",
-        duration: "60 min",
-        price: "",
+        duration: "45 min",
+        price: "65 €",
         category: "Manuale",
         icon: "HandMetal",
         benefits: [
@@ -379,8 +379,8 @@ export const itTranslations: Translations = {
         title: "Riabilitazione Ortopedica & Traumatologica",
         shortDesc: "Recupero post-infortunio e post-operatorio, riatletizzazione e prevenzione delle recidive.",
         fullDesc: "Programmi evidence-based di recupero funzionale dopo traumi articolari, fratture, protesi (anca, ginocchio) o interventi legamentosi.",
-        duration: "60 min",
-        price: "",
+        duration: "45 min",
+        price: "65 €",
         category: "Ortopedia",
         icon: "Activity",
         benefits: [
@@ -395,8 +395,8 @@ export const itTranslations: Translations = {
         title: "Rieducazione & Ginnastica Posturale",
         shortDesc: "Riequilibrio delle catene muscolari, correzione dismorfismi e allungamento miofasciale.",
         fullDesc: "Percorso individuale che può includere esercizi e posture guidate, in base alla valutazione e agli obiettivi concordati.",
-        duration: "60 min",
-        price: "",
+        duration: "45 min",
+        price: "65 €",
         category: "Postura",
         icon: "Accessibility",
         benefits: [
@@ -411,8 +411,8 @@ export const itTranslations: Translations = {
         title: "Riabilitazione Neurologica & Prevenzione Cadute",
         shortDesc: "Rieducazione neuromotoria, equilibrio, coordinazione e prevenzione delle cadute nell’anziano.",
         fullDesc: "Interventi terapeutici dedicati a persone con patologie o esiti neurologici, deficit di equilibrio, capogiri, vertigini e instabilità posturale.",
-        duration: "60 min",
-        price: "",
+        duration: "45 min",
+        price: "65 €",
         category: "Neurologia",
         icon: "ShieldCheck",
         benefits: [
@@ -427,8 +427,8 @@ export const itTranslations: Translations = {
         title: "Massoterapia & Linfodrenaggi",
         shortDesc: "Massaggio terapeutico decontratturante, drenaggio linfatico manuale e riduzione del dolore cronico.",
         fullDesc: "Trattamenti manuali specifici per stimolare la circolazione sanguigna e linfatica, drenare edemi post-traumatici o post-chirurgici e sciogliere contratture muscolari profonde.",
-        duration: "60 min",
-        price: "",
+        duration: "45 min",
+        price: "65 €",
         category: "Terapie",
         icon: "HeartPulse",
         benefits: [

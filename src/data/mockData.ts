@@ -1,5 +1,5 @@
 import { Service, Testimonial, TimeSlot } from '../types';
-import { itTranslations } from '../i18n/it';
+import { SERVICES_DATA } from '../constants/data';
 import { getAllReviews } from './reviewsConfig';
 import { siteConfig } from '../config/siteConfig';
 import heroBackground from '../assets/images/doctor_davide_lucano_800.webp';
@@ -9,7 +9,7 @@ export const LOGO_ICON_URL = "/logo.svg";
 
 export const HERO_BG_URL = heroBackground;
 
-export const SERVICES: Service[] = itTranslations.services.items;
+export const SERVICES: Service[] = SERVICES_DATA;
 
 export const TESTIMONIALS: Testimonial[] = getAllReviews();
 
@@ -26,5 +26,5 @@ export const STUDIO_INFO = {
   email: siteConfig.studio.email,
   hours: siteConfig.studio.openingHours.map(h => ({ days: h.days, time: h.hours })),
   piva: siteConfig.studio.piva,
-  director: `${siteConfig.doctor.name} - ${siteConfig.doctor.alboNumber}`
+  director: `${siteConfig.doctor.name} - Albo FNOFI Milano n. ${siteConfig.doctor.alboNumber}`
 };

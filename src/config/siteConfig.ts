@@ -1,4 +1,3 @@
-import defaultDoctorImage from '../assets/images/davide_lucano.jpeg';
 import { TimeSlot } from '../types';
 
 /**
@@ -27,6 +26,8 @@ const parseEnvString = (val: unknown, defaultVal: string): string => {
   return String(val).trim();
 };
 
+const doctorAlboNumber = parseEnvString(import.meta.env.VITE_DOCTOR_ALBO, '7266');
+
 /**
  * =========================================================================================
  * ⚙️ CENTRO DI CONFIGURAZIONE GLOBALE DEL SITO (LATO CODICE & VARIABILI D'AMBIENTE NETLIFY)
@@ -49,12 +50,12 @@ export const siteConfig = {
   doctor: {
     name: parseEnvString(import.meta.env.VITE_DOCTOR_NAME, "Dott. Davide Lucano"),
     title: parseEnvString(import.meta.env.VITE_DOCTOR_TITLE, "Fisioterapista & Terapista Manuale"),
-    alboNumber: parseEnvString(import.meta.env.VITE_DOCTOR_ALBO, "Iscritto Ordine Fisioterapisti (FNOFI Milano) n. 1420"),
+    alboNumber: doctorAlboNumber,
     experienceYears: "5 anni",
     tagline: "Valutazione clinica evidence-based e percorsi riabilitativi 1-a-1 personalizzati",
     
     // Foto del dottore: usa l'immagine locale ottimizzata oppure un URL diretto esterno
-    photoUrl: defaultDoctorImage,
+    photoUrl: "/doctor_davide_lucano.jpg",
 
     // Breve biografia clinica presentata nella card "Chi sono"
     bio: "Fisioterapista laureato presso l'Università degli Studi di Milano con Master di I livello in Terapia Manuale e Fisioterapia Muscoloscheletrica. Esperienza clinica maturata presso importanti strutture sanitarie milanesi (Don Gnocchi, San Carlo, Pio Albergo Trivulzio), con presa in carico globale ed empatica della persona.",
@@ -74,7 +75,7 @@ export const siteConfig = {
       "Laurea in Fisioterapia (Università degli Studi di Milano)",
       "Master di I livello in Terapia Manuale e Fisioterapia Muscoloscheletrica",
       "Esperienza clinica c/o Fondazione Don Gnocchi, Ospedale San Carlo e Pio Albergo Trivulzio",
-      "Iscritto Ordine Fisioterapisti (FNOFI Milano) n. 1420"
+      `Iscritto Ordine Fisioterapisti (FNOFI Milano) n. ${doctorAlboNumber}`
     ],
 
     // Servizi e Terapie cliniche trattate (integrando richiesta utente e allegato fotografico)

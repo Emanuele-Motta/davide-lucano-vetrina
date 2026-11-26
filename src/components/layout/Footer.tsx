@@ -60,7 +60,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal, onOpenCookiePrefere
               <div className="flex items-center gap-2">
                 <ShieldCheck className="w-3.5 h-3.5 text-[#006875] shrink-0" />
                 <span className="font-medium text-[#1d1d1f]">{DOCTOR_DATA.name}</span>
-                <span>• {DOCTOR_DATA.alboNumber}</span>
+                <span>• Albo FNOFI Milano n. {DOCTOR_DATA.alboNumber}</span>
               </div>
               {STUDIO_DATA.piva && (
                 <p className="text-[#6e6e73] pl-5.5">

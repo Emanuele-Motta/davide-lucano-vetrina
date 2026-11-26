@@ -168,7 +168,7 @@ export const BookingContactDirectSection: React.FC<BookingContactDirectSectionPr
                 </li>
                 <li className="flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                  <span>{siteConfig.doctor.name} {siteConfig.doctor.alboNumber}</span>
+                  <span>{siteConfig.doctor.name} · Albo FNOFI Milano n. {siteConfig.doctor.alboNumber}</span>
                 </li>
               </ul>
             </div>

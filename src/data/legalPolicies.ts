@@ -49,7 +49,7 @@ export const COOKIE_AUDIT_TABLE: CookieAuditItem[] = [
 export const PRIVACY_POLICY_SECTIONS = [
   {
     title: '1. Titolare del Trattamento dei Dati',
-    content: `Il Titolare del Trattamento è il ${siteConfig.doctor.name}, ${siteConfig.doctor.title}, regolarmente iscritto all'Albo dell'${siteConfig.doctor.alboNumber}.
+    content: `Il Titolare del Trattamento è il ${siteConfig.doctor.name}, ${siteConfig.doctor.title}, regolarmente iscritto all'Albo FNOFI Milano n. ${siteConfig.doctor.alboNumber}.
 Sede dello Studio: ${siteConfig.studio.fullAddress}
 Codice Fiscale / Partita IVA: ${siteConfig.studio.piva || 'da configurare prima della pubblicazione'}
 Email per l'esercizio dei diritti privacy: ${siteConfig.studio.email} - PEC: ${siteConfig.studio.pec}

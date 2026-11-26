@@ -1,6 +1,5 @@
 import { Service, Testimonial } from '../types';
 import { siteConfig } from '../config/siteConfig';
-import defaultDoctorImage from '../assets/images/davide_lucano.jpeg';
 
 /**
  * =========================================================================
@@ -43,7 +42,7 @@ export const TRUST_BADGES = [
   {
     id: "albo",
     title: "Albo Professionale",
-    subtitle: "FNOFI Milano n. 1420",
+    subtitle: `FNOFI Milano n. ${siteConfig.doctor.alboNumber}`,
     description: "Professionista sanitario abilitato con iscrizione all'Ordine dei Fisioterapisti di Milano."
   },
   {
@@ -68,7 +67,7 @@ export const TRUST_BADGES = [
 
 /**
  * =========================================================================
- * 🩺 CATALOGO SERVIZI & PERCORSI CLINICI (SENZA PREZZI / COSTI ESPOSTI)
+ * 🩺 CATALOGO SERVIZI & PERCORSI CLINICI CON TARIFFE
  * =========================================================================
  * Mantenute le card cliniche e rimossa la Tecar terapia capacitiva e resistiva.
  */
@@ -77,7 +76,7 @@ export const SERVICES_DATA: Service[] = [
     id: 'prima-visita',
     title: 'Prima visita fisioterapica',
     category: 'valutazione',
-    price: '',
+    price: '80 €',
     duration: '60 min',
     icon: 'Stethoscope',
     shortDesc: 'Colloquio anamnestico, valutazione funzionale e definizione condivisa degli obiettivi.',
@@ -91,8 +90,8 @@ export const SERVICES_DATA: Service[] = [
     id: 'terapia-manuale',
     title: 'Terapia Manuale & Riabilitazione Muscoloscheletrica',
     category: 'manuale',
-    price: '',
-    duration: '60 min',
+    price: '65 €',
+    duration: '45 min',
     icon: 'HandMetal',
     shortDesc: 'Mobilizzazioni articolari, rilascio miofasciale e trattamento specifico per colonna vertebrale e articolazioni.',
     shortDescription: 'Mobilizzazioni articolari, rilascio miofasciale e trattamento specifico per colonna vertebrale e articolazioni.',
@@ -105,8 +104,8 @@ export const SERVICES_DATA: Service[] = [
     id: 'riabilitazione-ortopedica',
     title: 'Riabilitazione Ortopedica, Post-Chirurgica & Traumatologica',
     category: 'ortopedica',
-    price: '',
-    duration: '60 min',
+    price: '65 €',
+    duration: '45 min',
     icon: 'Activity',
     shortDesc: 'Recupero funzionale post-operatorio e post-infortunio, riatletizzazione e prevenzione delle recidive.',
     shortDescription: 'Recupero funzionale post-operatorio e post-infortunio, riatletizzazione e prevenzione delle recidive.',
@@ -119,8 +118,8 @@ export const SERVICES_DATA: Service[] = [
     id: 'rieducazione-posturale',
     title: 'Rieducazione & Ginnastica Posturale',
     category: 'posturale',
-    price: '',
-    duration: '60 min',
+    price: '65 €',
+    duration: '45 min',
     icon: 'Accessibility',
     shortDesc: 'Allungamento delle catene muscolari retratte, correzione dismorfismi e riequilibrio della colonna.',
     shortDescription: 'Allungamento delle catene muscolari retratte, correzione dismorfismi e riequilibrio della colonna.',
@@ -133,8 +132,8 @@ export const SERVICES_DATA: Service[] = [
     id: 'riabilitazione-neurologica',
     title: 'Riabilitazione Neurologica & Prevenzione Cadute',
     category: 'neurologica',
-    price: '',
-    duration: '60 min',
+    price: '65 €',
+    duration: '45 min',
     icon: 'ShieldCheck',
     shortDesc: 'Rieducazione neuromotoria, equilibrio, coordinazione e prevenzione delle cadute nell’anziano.',
     shortDescription: 'Rieducazione neuromotoria, equilibrio, coordinazione e prevenzione delle cadute nell’anziano.',
@@ -147,8 +146,8 @@ export const SERVICES_DATA: Service[] = [
     id: 'massoterapia-linfodrenaggio',
     title: 'Massoterapia & Linfodrenaggi',
     category: 'terapie-manuali',
-    price: '',
-    duration: '60 min',
+    price: '65 €',
+    duration: '45 min',
     icon: 'HeartPulse',
     shortDesc: 'Massaggio terapeutico decontratturante, drenaggio linfatico manuale e gestione del dolore cronico.',
     shortDescription: 'Massaggio terapeutico decontratturante, drenaggio linfatico manuale e gestione del dolore cronico.',
@@ -254,5 +253,5 @@ export const NAVIGATION_LINKS = [
 export const ASSETS = {
   logoFull: "/logo-full.svg",
   logoIcon: "/logo.svg",
-  doctorPhoto: defaultDoctorImage
+  doctorPhoto: siteConfig.doctor.photoUrl
 };

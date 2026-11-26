@@ -127,7 +127,7 @@ export const Hero: React.FC<HeroProps> = ({ onBookClick, onExploreAbout, onExplo
         >
           <div className="flex items-center gap-1.5">
             <Award className="w-3.5 h-3.5 text-[#006875] shrink-0" />
-            <span className="font-medium text-[#1d1d1f]">{DOCTOR_DATA.alboNumber}</span>
+            <span className="font-medium text-[#1d1d1f]">Albo FNOFI Milano n. {DOCTOR_DATA.alboNumber}</span>
           </div>
           <div className="flex items-center gap-1.5">
             <Clock className="w-3.5 h-3.5 text-[#006875] shrink-0" />

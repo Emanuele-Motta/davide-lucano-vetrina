@@ -94,7 +94,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
 
                 <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11.5px] font-medium bg-black/[0.03] text-[#5e5e62]">
                   <GraduationCap className="w-3.5 h-3.5 text-[#006875] shrink-0" />
-                  <span>{DOCTOR_DATA.alboNumber}</span>
+                  <span>Albo FNOFI Milano n. {DOCTOR_DATA.alboNumber}</span>
                 </div>
               </div>
 

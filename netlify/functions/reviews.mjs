@@ -8,6 +8,28 @@ const jsonResponse = (data, status = 200) => new Response(JSON.stringify(data), 
 
 const validRating = (value) => Number.isInteger(Number(value)) && Number(value) >= 1 && Number(value) <= 5;
 
+function getAllowedHttpsUrl(value, allowedDomain) {
+  if (typeof value !== 'string') return '';
+
+  let url;
+  try {
+    url = new URL(value);
+  } catch (error) {
+    if (error instanceof TypeError) return '';
+    throw error;
+  }
+
+  const hostname = url.hostname.toLowerCase();
+  if (
+    url.protocol !== 'https:' ||
+    (hostname !== allowedDomain && !hostname.endsWith(`.${allowedDomain}`))
+  ) {
+    return '';
+  }
+
+  return url.href;
+}
+
 async function getGoogleReviews() {
   const apiKey = process.env.GOOGLE_PLACES_API_KEY;
   const placeId = process.env.GOOGLE_PLACE_ID;
@@ -38,7 +60,8 @@ async function getGoogleReviews() {
       treatment: 'Recensione Google',
       date: review.relativePublishTimeDescription || review.publishTime || '',
       source: 'google',
-      profileUrl: review.authorAttribution?.uri || place.googleMapsUri || '',
+      profileUrl: getAllowedHttpsUrl(review.authorAttribution?.uri, 'google.com')
+        || getAllowedHttpsUrl(place.googleMapsUri, 'google.com'),
       verifiedPatient: false,
     }];
   });
@@ -77,7 +100,7 @@ async function getMioDottoreReviews() {
       treatment: review.treatment || review.service || 'Recensione MioDottore',
       date: review.date || review.publishedAt || '',
       source: 'miodottore',
-      profileUrl: typeof review.url === 'string' && review.url.startsWith('https://') ? review.url : '',
+      profileUrl: getAllowedHttpsUrl(review.url, 'miodottore.it'),
       verifiedPatient: review.verifiedPatient === true,
     }];
   });

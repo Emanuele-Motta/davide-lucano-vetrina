@@ -16,7 +16,7 @@ Tutto il sito è una **vetrina professionale configurabile al 100% lato codice**
 `/src/config/siteConfig.ts`
 
 Questo file esporta `siteConfig` ed è suddiviso in 5 aree tematiche ben documentate:
-1. **`doctor`**: Nome, titolo, numero iscrizione Albo FNOFI (n. 1420), anni di esperienza, rating (5.0 ★), foto ufficiale (`photoUrl`), biografia clinica, elenco credenziali, specialità e citazione clinica.
+1. **`doctor`**: Nome, titolo, numero iscrizione Albo FNOFI (n. 7266), anni di esperienza, rating (5.0 ★), foto ufficiale (`photoUrl`), biografia clinica, elenco credenziali, specialità e citazione clinica.
 2. **`studio`**: Nome dello studio, via, civico, CAP, città (Pieve Emanuele, Milano), telefono (+39 02 8716 9421), cellulare/WhatsApp (+39 347 123 4567 e link `whatsappLink`), email, PEC, P.IVA, orari di apertura feriali/sabato e URL di Google Maps.
 3. **`booking`**:
    - `isEnabled`: toggle generale per abilitare/disabilitare il calendario e la prenotazione online su tutto il sito (se `false`, il sito mostra automaticamente i canali di contatto diretto).

@@ -53,8 +53,10 @@ export const ServiceDetailModal: React.FC<ServiceDetailModalProps> = ({
         <div className="flex items-center gap-2 text-[13.5px] text-[#5f5e5e] mb-6">
           <span className="flex items-center gap-1.5 font-medium text-[#006875]">
             <Clock className="w-4 h-4 text-[#006875]" />
-            {service.duration || '60 min'}
+            {service.duration}
           </span>
+          <span>•</span>
+          <span className="font-semibold text-[#006875]">{service.price}</span>
           <span>•</span>
           <span>Seduta individuale 1-a-1</span>
         </div>

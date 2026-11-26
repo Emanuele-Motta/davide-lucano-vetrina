@@ -65,7 +65,7 @@ The user interface adheres strictly to Apple's design principles: minimalism, pr
 ### 3.2 Professional Transparency & Fiscal Information
 - All mandatory Italian healthcare professional details are prominently disclosed in the Footer:
   - Full Name: `Dott. Davide Lucano`
-  - Professional Association: `Ordine dei Fisioterapisti di Milano (FNOFI) n. 1420`
+  - Professional Association: `Ordine dei Fisioterapisti di Milano (FNOFI) n. 7266`
   - VAT Number: `P.IVA`
   - Certified Email (PEC): `davide.lucano@pec.it`
   - Registered Clinic Address: `Via delle Betulle 10, 20072 Pieve Emanuele (MI)`

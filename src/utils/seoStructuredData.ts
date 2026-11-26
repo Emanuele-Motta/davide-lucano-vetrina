@@ -56,7 +56,7 @@ export function generateStructuredData(baseUrl = siteConfig.siteUrl) {
           '@type': 'Person',
           name: siteConfig.doctor.name,
           jobTitle: siteConfig.doctor.title,
-          memberOf: siteConfig.doctor.alboNumber,
+          memberOf: `Ordine Fisioterapisti FNOFI Milano n. ${siteConfig.doctor.alboNumber}`,
           alumniOf: 'Università degli Studi di Milano',
         },
         hasOfferCatalog: {
@@ -70,6 +70,9 @@ export function generateStructuredData(baseUrl = siteConfig.siteUrl) {
                 name: service.title,
                 description: service.shortDesc,
               },
+              price: service.price.replace(/[^\d]/g, ''),
+              priceCurrency: 'EUR',
+              eligibleDuration: `PT${parseInt(service.duration, 10)}M`,
             };
           }),
         },

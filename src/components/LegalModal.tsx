@@ -16,6 +16,7 @@ import {
   TERMS_SECTIONS 
 } from '../data/legalPolicies';
 import { useBodyScrollLock } from '../hooks/useBodyScrollLock';
+import { siteConfig } from '../config/siteConfig';
 
 export type LegalDocType = 'privacy' | 'cookies' | 'terms';
 
@@ -68,7 +69,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                 {activeTab === 'terms' && 'Termini e Condizioni delle Prestazioni Fisioterapiche'}
               </h2>
               <p className="text-[12px] text-[#006875] font-medium">
-                Dott. Davide Lucano • Fisioterapista (Albo FNOFI Milano n. 1420)
+                Dott. Davide Lucano • Fisioterapista (Albo FNOFI Milano n. {siteConfig.doctor.alboNumber})
               </p>
             </div>
           </div>
